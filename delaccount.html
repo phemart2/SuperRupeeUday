@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
+  <title>Delete Account</title>
+  <style>
+    :root {
+      --brand: #1772FF;
+      --brand-soft: #EEF4FF;
+      --ink: #0F172A;
+      --ink-soft: #475569;
+      --muted: #64748B;
+      --line: #E9EEF5;
+      --soft: #F6F8FB;
+      --white: #FFFFFF;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+      background: var(--white);
+      color: var(--ink);
+      line-height: 1.6;
+      -webkit-text-size-adjust: 100%;
+      -webkit-font-smoothing: antialiased;
+    }
+    .page {
+      max-width: 520px;
+      margin: 0 auto;
+      padding: 8px 16px 32px;
+    }
+
+    /* Top intro: plain white */
+    .hero {
+      background: var(--white);
+      padding: 16px 4px 18px;
+    }
+    .hero h1 {
+      margin: 0 0 8px;
+      font-size: 22px;
+      line-height: 1.3;
+      font-weight: 700;
+      letter-spacing: -0.2px;
+      color: var(--ink);
+    }
+    .hero p {
+      margin: 0;
+      font-size: 14px;
+      line-height: 1.65;
+      color: var(--muted);
+    }
+
+    /* Sections */
+    .card {
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 18px 16px;
+      margin-bottom: 12px;
+    }
+    .card h2 {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin: 0 0 10px;
+      font-size: 16px;
+      line-height: 1.4;
+      font-weight: 700;
+      color: var(--ink);
+    }
+    .card h2::before {
+      content: "";
+      flex: 0 0 auto;
+      width: 4px;
+      height: 15px;
+      border-radius: 2px;
+      background: var(--brand);
+    }
+    .card p {
+      margin: 0 0 8px;
+      font-size: 14px;
+      line-height: 1.65;
+      color: var(--ink-soft);
+    }
+    .card p:last-child { margin-bottom: 0; }
+
+    ol.steps {
+      list-style: none;
+      margin: 2px 0 12px;
+      padding: 0;
+      display: grid;
+      gap: 12px;
+      counter-reset: step;
+    }
+    ol.steps li {
+      position: relative;
+      padding-left: 34px;
+      font-size: 14px;
+      line-height: 1.55;
+      color: var(--ink-soft);
+      counter-increment: step;
+    }
+    ol.steps li::before {
+      content: counter(step);
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      background: var(--brand-soft);
+      color: var(--brand);
+      font-size: 12px;
+      font-weight: 700;
+      text-align: center;
+      line-height: 22px;
+    }
+
+    ul {
+      list-style: none;
+      margin: 4px 0 10px;
+      padding: 0;
+      display: grid;
+      gap: 9px;
+    }
+    ul:last-child { margin-bottom: 0; }
+    ul li {
+      position: relative;
+      padding-left: 16px;
+      font-size: 14px;
+      line-height: 1.55;
+      color: var(--ink-soft);
+    }
+    ul li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 9px;
+      width: 5px;
+      height: 5px;
+      border-radius: 50%;
+      background: var(--brand);
+      opacity: 0.85;
+    }
+
+    .highlight {
+      font-weight: 700;
+      color: var(--ink);
+    }
+    a {
+      color: var(--brand);
+      text-decoration: none;
+      word-break: break-word;
+    }
+    a:hover { text-decoration: underline; }
+
+    .footer {
+      margin: 4px 0 0;
+      padding: 16px 8px 0;
+      border-top: 1px solid var(--line);
+      text-align: center;
+      font-size: 11px;
+      line-height: 1.6;
+      color: #94A3B8;
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <section class="hero">
+      <h1>Delete Account</h1>
+      <p>This page explains how to delete your SuperRupeeUday:Credit Limit account, operated by Phemart (the &ldquo;Service Provider&rdquo;), and what happens after deletion.</p>
+    </section>
+
+    <section class="card">
+      <h2>How to delete your account</h2>
+      <ol class="steps">
+        <li>Log in to the SuperRupeeUday:Credit Limit app.</li>
+        <li>Tap <strong class="highlight">Me</strong> on the bottom navigation bar.</li>
+        <li>Tap <strong class="highlight">Settings</strong>.</li>
+        <li>Tap <strong class="highlight">Clear data</strong> and tap <strong class="highlight">Confirm</strong> in the confirmation dialog.</li>
+      </ol>
+      <p>After you confirm, the account deletion request is submitted to the Service Provider&rsquo;s server, account data stored on your device is cleared, and you are returned to the login page.</p>
+      <p><strong class="highlight">Important:</strong> If you have an active loan order that has not been fully repaid, account deletion may not take effect. Please make sure all loan orders are settled before deleting your account.</p>
+    </section>
+
+    <section class="card">
+      <h2>What happens after deletion</h2>
+      <ul>
+        <li>Your account and the personal data associated with it are deleted, and you are logged out of the Application.</li>
+        <li>Device information, app list, and location data collected for risk control are deleted after your credit limit assessment is completed, as described in our <a href="privacy.html">Privacy Policy</a>.</li>
+        <li>Certain records may be retained only where required by applicable law or regulation.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Need help</h2>
+      <p>If you cannot log in to the Application or have questions about deleting your account, contact the Service Provider at <a href="mailto:phemartconsumers@gmail.com">phemartconsumers@gmail.com</a>.</p>
+    </section>
+
+    <p class="footer">SuperRupeeUday:Credit Limit &middot; Delete Account &middot; Last updated 2026-12-25</p>
+  </div>
+</body>
+</html>
